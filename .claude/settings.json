@@ -1,0 +1,21 @@
+{
+  "enabledPlugins": {
+    "slidev@slidev-plugins": true,
+    "ultralytics-yolo@anthropic-plugin-directory": true,
+    "roboflow@roboflow": true
+  },
+  "extraKnownMarketplaces": {
+    "slidev-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "slidevjs/slidev"
+      }
+    },
+    "roboflow": {
+      "source": {
+        "source": "github",
+        "repo": "roboflow/computer-vision-skills"
+      }
+    }
+  }
+}
