@@ -52,3 +52,8 @@ Slidev expects `slides.md`, `style.css` and `slide-top.vue` in the root folder. 
 - Use `!mt-4` instead of `mt-4` on `<p>`. The theme overrides the normal margin classes.
 - Do not run an export while the dev server is running. It breaks the Vite cache. If slides stop loading, restart the server.
 - After every change, look at the slide with all clicks open. Text that does not fit is cut off without a warning.
+
+## To do
+
+- [ ] Work on a practical example and keep its scripts in this repo
+- [ ] Add an MLOps platform such as MLflow to manage experiments, and to deploy and trace models
